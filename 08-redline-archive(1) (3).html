@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08090b">
+<title>08 REDLINE — The 2008 Car Archive</title>
+<style>
+:root{--bg:#08090b;--panel:#101317;--panel2:#151a20;--line:#252c34;--red:#ff3b30;--orange:#ff7a34;--text:#f3f5f6;--muted:#8e9aa5;--steel:#aeb8c2;--green:#78e0b0;--shadow:0 22px 70px #0009;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#2c1514 0,transparent 35%),linear-gradient(180deg,#0b0d10,#070809 55%,#0a0b0d);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;overflow-x:hidden}body:before{content:"";pointer-events:none;position:fixed;inset:0;z-index:0;opacity:.17;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(to bottom,#000,transparent 90%)}body:after{content:"";pointer-events:none;position:fixed;inset:-30% -20%;z-index:0;background:linear-gradient(110deg,transparent 42%,#ff3b300d 49%,transparent 54%);transform:translateX(-70%);animation:ambientSweep 13s linear infinite}@keyframes ambientSweep{to{transform:translateX(70%)}}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit}.wrap{width:min(1260px,calc(100% - 36px));margin:auto;position:relative;z-index:1}.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff13;position:sticky;top:0;z-index:15;background:#08090be8;backdrop-filter:blur(18px);padding:0 max(18px,calc((100vw - 1260px)/2))}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{width:40px;height:40px;border:1px solid #ff5145;border-radius:10px;display:grid;place-items:center;color:#ff5248;font-weight:950;font-style:italic;letter-spacing:-2px;box-shadow:0 0 24px #ff3b3029}.brand-name{font-weight:950;letter-spacing:.12em;font-size:13px}.brand-sub{color:var(--muted);font-size:9px;letter-spacing:.23em;margin-top:3px}.nav{display:flex;align-items:center;gap:7px}.nav button,.ghost{border:1px solid transparent;background:transparent;color:#aab3bb;padding:10px 13px;border-radius:9px;font-size:11px;font-weight:800;letter-spacing:.11em}.nav button.active,.nav button:hover,.ghost:hover{background:#ffffff0b;border-color:#ffffff19;color:white}.nav button.active{color:#ff665b}.btn{border:0;color:white;background:linear-gradient(115deg,#ff3b30,#ce241c);border-radius:10px;padding:13px 17px;font-weight:900;font-size:11px;letter-spacing:.13em;box-shadow:0 8px 28px #ff352b30;transition:.2s transform,.2s filter}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.btn.secondary{background:#1c242c;border:1px solid #36404a;box-shadow:none}.btn.ghostbtn{background:#ffffff08;border:1px solid #ffffff20;box-shadow:none}.btn.small{padding:9px 12px;font-size:10px}.iconbtn{width:38px;height:38px;border-radius:10px;background:#ffffff08;border:1px solid #ffffff18;color:#c8d0d8;display:grid;place-items:center}.iconbtn:hover{border-color:#ff5a50;color:white}.page{display:none;padding:36px 0 70px;animation:pageIn .35s ease}.page.active{display:block}@keyframes pageIn{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}.eyebrow{display:flex;align-items:center;gap:9px;color:#ff685e;font-size:10px;font-weight:900;letter-spacing:.24em;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--red);box-shadow:0 0 12px var(--red)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(48px,8vw,98px);line-height:.91;letter-spacing:-.075em;font-weight:1000;margin:22px 0 19px;text-transform:uppercase}h1 .stroke{color:transparent;-webkit-text-stroke:1.3px #dce2e8}.hero{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:30px;min-height:570px;padding:42px 0 52px}.hero-copy p{color:#9da8b1;max-width:470px;line-height:1.7;font-size:14px}.hero-kicker{display:inline-flex;gap:12px;align-items:center;margin-top:12px;padding:9px 12px;border:1px solid #ffffff18;border-radius:6px;background:#ffffff06;color:#c6ced5;font-size:10px;letter-spacing:.18em}.hero-kicker b{color:#ff675e}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.hero-art{position:relative;min-height:420px;display:grid;place-items:center;overflow:hidden}.hero-art:before{content:"";position:absolute;width:76%;height:57%;background:radial-gradient(ellipse,#ff3b3041,transparent 67%);filter:blur(24px)}.hero-art:after{content:"08";position:absolute;right:5%;top:-6%;font-size:clamp(140px,24vw,300px);font-weight:1000;color:#ffffff05;letter-spacing:-.12em}.hero-car{width:min(100%,650px);position:relative;z-index:1;filter:drop-shadow(0 28px 36px #000)}.hero-caption{position:absolute;bottom:20px;left:8%;right:8%;display:flex;justify-content:space-between;color:#74818c;font-size:9px;letter-spacing:.22em;text-transform:uppercase;border-top:1px solid #ffffff1b;padding-top:12px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;border-top:1px solid #ffffff16;border-bottom:1px solid #ffffff16;padding:20px 0}.stat{padding:5px 18px;border-right:1px solid #ffffff16}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat strong{display:block;font-size:28px;letter-spacing:-.06em}.stat span{font-size:9px;color:#85919c;letter-spacing:.18em;text-transform:uppercase}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:15px 0 24px}.sectionhead h2{font-size:clamp(30px,5vw,50px);letter-spacing:-.065em;margin:8px 0 0;text-transform:uppercase}.sectionhead p{color:var(--muted);font-size:12px;max-width:490px;line-height:1.6;margin:0}.feature-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:38px}.feature{padding:23px;background:linear-gradient(135deg,#161c22,#0e1115);border:1px solid #ffffff15;border-radius:var(--radius);min-height:160px;position:relative;overflow:hidden}.feature:after{content:"";position:absolute;width:160px;height:160px;border:1px solid #ff4b402b;border-radius:50%;right:-40px;bottom:-85px;box-shadow:0 0 0 18px #ff4b4009,0 0 0 38px #ff4b4005}.feature h3{font-size:20px;letter-spacing:-.04em;margin:13px 0 7px}.feature p{color:#8c99a4;font-size:12px;line-height:1.6;max-width:430px}.filters{display:grid;grid-template-columns:1.5fr .8fr .8fr .7fr;gap:9px;padding:13px;background:#101419;border:1px solid #ffffff15;border-radius:14px;margin:18px 0}.field{display:flex;flex-direction:column;gap:6px}.field label{font-size:9px;color:#7e8b96;letter-spacing:.18em;text-transform:uppercase;font-weight:800}.field input,.field select,.textinput{width:100%;background:#090c0f;border:1px solid #29313a;color:#edf2f5;border-radius:9px;padding:12px 13px;outline:none;min-width:0}.field input:focus,.field select:focus,.textinput:focus{border-color:#ff554b;box-shadow:0 0 0 3px #ff443018}.field select{appearance:auto}.archive-meta{display:flex;align-items:center;justify-content:space-between;color:#8996a1;font-size:10px;letter-spacing:.12em;margin:14px 1px}.archive-meta b{color:white}.car-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.car-card{border:1px solid #ffffff16;background:linear-gradient(145deg,#141a20,#0e1115);border-radius:15px;overflow:hidden;transition:.22s transform,.22s border-color;min-width:0}.car-card:hover{transform:translateY(-4px);border-color:#ff554b70}.car-visual{height:142px;background:radial-gradient(ellipse at 50% 80%,#ff45351e,transparent 60%),linear-gradient(130deg,#1a222b,#101419 65%);position:relative;display:grid;place-items:center;overflow:hidden}.car-visual:after{content:"";position:absolute;bottom:20px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,#ff5c50a6,transparent);box-shadow:0 0 12px #ff4137}.car-visual svg{width:85%;max-height:110px;filter:drop-shadow(0 12px 8px #000)}.year-chip{position:absolute;top:10px;left:10px;padding:6px 8px;border:1px solid #ffffff24;background:#080b0dbb;color:#ff8a7e;border-radius:5px;font-size:8px;font-weight:900;letter-spacing:.14em}.card-actions{position:absolute;right:9px;top:9px;display:flex;gap:5px}.card-actions button{width:29px;height:29px;border-radius:8px;border:1px solid #ffffff21;background:#0a0d10c9;color:#9ca8b2}.card-actions button.on{color:#ff6b63;border-color:#ff5b50;background:#ff3b301b}.car-info{padding:14px}.make{font-size:9px;color:#ff6c61;font-weight:900;letter-spacing:.18em;text-transform:uppercase}.car-info h3{font-size:19px;letter-spacing:-.04em;margin:5px 0 9px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font-size:8px;border:1px solid #ffffff17;border-radius:5px;color:#a0abb5;padding:5px 7px;letter-spacing:.1em;text-transform:uppercase}.card-bottom{display:flex;gap:7px;margin-top:13px}.card-bottom button{flex:1;min-width:0}.tiny{font-size:9px!important;padding:9px 8px!important}.empty{padding:42px 15px;text-align:center;color:#8b98a3;border:1px dashed #38424c;border-radius:13px}.comparebar{position:fixed;left:50%;bottom:16px;transform:translate(-50%,150%);z-index:20;display:flex;align-items:center;gap:12px;background:#11171df2;border:1px solid #ff554b70;border-radius:13px;padding:11px 13px;box-shadow:var(--shadow);transition:.25s}.comparebar.show{transform:translate(-50%,0)}.comparebar span{font-size:11px;color:#c4cdd5;white-space:nowrap}.comparebar b{color:#ff6b60}.note{padding:16px;border:1px solid #ffffff17;border-left:3px solid #ff5146;border-radius:10px;background:#12171c;color:#98a5af;font-size:11px;line-height:1.65;margin-top:22px}.note a{color:#ff9188}.garage-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:15px}.panel{background:linear-gradient(145deg,#151b21,#0e1115);border:1px solid #ffffff16;border-radius:16px;padding:20px}.panel h3{font-size:18px;margin:0 0 6px}.panel-sub{font-size:11px;color:#8b98a3;line-height:1.6}.saved-list{display:grid;gap:9px;margin-top:16px}.saved-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px;border:1px solid #ffffff14;border-radius:10px;background:#090c0f}.saved-item strong{display:block;font-size:12px}.saved-item small{color:#81909b;font-size:9px}.saved-item button{padding:8px 10px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.source-link{display:flex;align-items:center;justify-content:space-between;padding:12px;border:1px solid #ffffff14;background:#0c1014;border-radius:9px;text-decoration:none;color:#b6c0c8;font-size:11px;margin-top:9px}.source-link:hover{border-color:#ff5b50;color:white}.modal{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:18px;background:#000c;backdrop-filter:blur(12px)}.modal.open{display:flex}.modalbox{width:min(1030px,100%);max-height:min(94vh,900px);overflow:auto;background:linear-gradient(145deg,#151c22,#090c10);border:1px solid #ffffff23;border-radius:18px;box-shadow:var(--shadow);position:relative}.modalhead{display:flex;align-items:center;justify-content:space-between;padding:17px 20px;border-bottom:1px solid #ffffff16;position:sticky;top:0;background:#11171cf2;backdrop-filter:blur(10px);z-index:4}.modalhead strong{font-size:11px;letter-spacing:.2em;color:#ff766c}.modalbody{padding:20px}.custom-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:17px}.viewer-wrap{background:radial-gradient(ellipse at center,#34201d,#11161b 66%);border:1px solid #ffffff19;border-radius:15px;overflow:hidden;position:relative;min-height:370px}.viewer-wrap canvas{width:100%;height:100%;min-height:370px;display:block}.viewer-label{position:absolute;left:14px;top:13px;color:#c4cbd1;font-size:9px;letter-spacing:.18em;text-transform:uppercase;pointer-events:none}.viewer-foot{position:absolute;bottom:12px;left:14px;right:14px;display:flex;justify-content:space-between;color:#9ca8b2;font-size:9px;letter-spacing:.1em;pointer-events:none}.viewer-fallback{display:none;min-height:370px;place-items:center;text-align:center;padding:25px;color:#9aa7b1}.viewer-fallback svg{width:80%;max-width:390px}.controls{display:grid;gap:13px}.control-group{border-bottom:1px solid #ffffff14;padding-bottom:12px}.control-group:last-child{border:0}.control-head{display:flex;justify-content:space-between;align-items:center;font-size:10px;font-weight:900;letter-spacing:.12em;color:#dbe1e6;text-transform:uppercase;margin-bottom:9px}.control-head em{font-style:normal;color:#ff837a;font-size:9px}.swatches{display:flex;gap:7px;flex-wrap:wrap}.swatch{width:27px;height:27px;border-radius:8px;border:2px solid #ffffff20;box-shadow:inset 0 0 0 1px #0006}.swatch.selected{outline:2px solid #ff665d;outline-offset:2px}.control-group input[type=range]{width:100%;accent-color:#ff4e43}.control-group select{width:100%;background:#090c0f;color:#e8edf1;border:1px solid #333d47;border-radius:8px;padding:9px}.toggles{display:flex;gap:7px;flex-wrap:wrap}.toggle{background:#0b0e12;border:1px solid #ffffff1b;color:#9aa6b0;border-radius:8px;padding:8px 9px;font-size:9px;letter-spacing:.09em}.toggle.on{border-color:#ff5146;color:#ff887e;background:#ff443018}.custom-foot{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:15px}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.detail-visual{min-height:250px;display:grid;place-items:center;background:radial-gradient(ellipse,#321c19,#10151a);border-radius:12px}.detail-visual svg{width:90%}.detail-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:15px 0}.detail-stat{padding:10px;background:#090d11;border:1px solid #ffffff14;border-radius:8px}.detail-stat small{display:block;color:#84919c;font-size:8px;letter-spacing:.13em;text-transform:uppercase}.detail-stat b{display:block;font-size:12px;margin-top:5px}.boot{position:fixed;inset:0;background:#050607;z-index:100;display:grid;place-items:center;overflow:hidden;transition:opacity .7s,visibility .7s}.boot.hide{opacity:0;visibility:hidden}.boot:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#fff0 0 3px,#ffffff05 4px);opacity:.5}.boot-beam{position:absolute;top:0;bottom:0;width:36%;left:-50%;background:linear-gradient(90deg,transparent,#ff3b3044,transparent);transform:skewX(-14deg);animation:bootbeam 1.7s ease-in-out forwards}.boot-core{text-align:center;z-index:1;animation:bootFade .9s ease .35s both}.boot-small{color:#ff7e73;font-size:10px;letter-spacing:.4em;font-weight:900}.boot-title{font-size:clamp(45px,12vw,100px);font-weight:1000;letter-spacing:-.09em;margin:13px 0 4px}.boot-title span{color:transparent;-webkit-text-stroke:1px #edf2f4}.boot-line{height:2px;width:min(260px,60vw);background:#292e34;margin:18px auto;overflow:hidden}.boot-line:after{content:"";display:block;height:100%;background:#ff4237;width:0;animation:loadline 1.7s ease forwards}.boot-core button{background:transparent;border:1px solid #ffffff24;color:#9ba7b0;padding:9px 14px;border-radius:7px;font-size:9px;letter-spacing:.16em;margin-top:13px}@keyframes bootbeam{to{left:130%}}@keyframes loadline{to{width:100%}}@keyframes bootFade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}.footer{padding:25px 0 45px;border-top:1px solid #ffffff14;color:#687680;font-size:9px;letter-spacing:.12em;display:flex;justify-content:space-between;gap:12px}.toast{position:fixed;top:88px;right:18px;background:#151c22;border:1px solid #ff564b80;color:#f5f7f8;padding:12px 15px;border-radius:10px;z-index:80;box-shadow:var(--shadow);font-size:11px;opacity:0;transform:translateY(-10px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:none}.hidden{display:none!important}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:auto;padding:34px 0 30px}.hero-art{min-height:310px;grid-row:1}.hero-copy{grid-row:2}.hero-art svg{max-width:560px}.car-grid{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr 1fr}.custom-layout{grid-template-columns:1fr}.viewer-wrap,.viewer-wrap canvas{min-height:330px}.controls{grid-template-columns:1fr 1fr;gap:12px}.control-group{min-width:0}.garage-layout,.feature-grid{grid-template-columns:1fr}.nav button{padding:9px 8px;font-size:9px}.topbar{height:66px}.brand-sub{display:none}}
+@media(max-width:580px){.wrap{width:calc(100% - 24px)}.topbar{padding:0 12px}.brand-mark{width:34px;height:34px}.brand-name{font-size:11px}.nav{gap:0}.nav button{font-size:8px;padding:8px 6px;letter-spacing:.06em}.nav .btn{padding:9px 10px;font-size:8px}.hero-art{min-height:240px}.hero-copy h1{font-size:54px}.stats{grid-template-columns:repeat(2,1fr);gap:14px}.stat{border:0;padding:4px 8px}.stat:nth-child(odd){border-right:1px solid #ffffff16}.stat strong{font-size:24px}.sectionhead{display:block}.sectionhead p{margin-top:9px}.car-grid{grid-template-columns:1fr 1fr;gap:8px}.car-visual{height:110px}.car-info{padding:10px}.car-info h3{font-size:15px}.tags .tag{font-size:7px}.card-bottom{flex-direction:column}.card-bottom button{width:100%}.filters{padding:9px;gap:7px}.field input,.field select{padding:10px 9px;font-size:11px}.custom-layout{gap:12px}.controls{grid-template-columns:1fr 1fr}.viewer-wrap,.viewer-wrap canvas{min-height:260px}.viewer-fallback{min-height:260px}.modal{padding:7px}.modalbody{padding:12px}.modalhead{padding:13px}.detail-grid,.about-grid{grid-template-columns:1fr}.comparebar{width:calc(100% - 20px);justify-content:space-between}.footer{display:block;line-height:1.8}.footer span{display:block}.hero-actions .btn{flex:1}.stats{margin-top:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="boot" id="boot"><div class="boot-beam"></div><div class="boot-core"><div class="boot-small">CALENDAR / MODEL YEAR 2008</div><div class="boot-title">08 <span>REDLINE</span></div><div class="boot-line"></div><div class="boot-small">THE CAR ARCHIVE</div><button id="skipBoot">SKIP INTRO ↗</button></div></div>
+<header class="topbar">
+  <a class="brand" href="#home" data-page="home"><div class="brand-mark">08</div><div><div class="brand-name">REDLINE ARCHIVE</div><div class="brand-sub">BORN IN 2008. BUILT TO DRIVE.</div></div></a>
+  <nav class="nav"><button class="active" data-page="home">HOME</button><button data-page="archive">ARCHIVE</button><button data-page="garage">MY GARAGE</button><button data-page="about">ABOUT</button></nav>
+  <button class="btn small" id="navRandom">RANDOM RIDE ↗</button>
+</header>
+<main class="wrap">
+<section class="page active" id="home">
+  <div class="hero">
+    <div class="hero-copy"><div class="eyebrow">THE 2008 AUTOMOTIVE ERA</div><h1>MADE IN<br><span class="stroke">2008.</span><br>BUILT TO<br>BE REMEMBERED.</h1><p>A deep-dive into the cars that defined the year. Browse the archive, compare the legends, then take your favourite into the garage and build your own look.</p><div class="hero-kicker"><b>08 / 08</b><span>YEAR-ONE ARCHIVE SYSTEM ONLINE</span></div><div class="hero-actions"><button class="btn" data-page="archive">ENTER THE ARCHIVE ↗</button><button class="btn secondary" data-page="garage">OPEN MY GARAGE</button></div></div>
+    <div class="hero-art"><svg class="hero-car" viewBox="0 0 760 390" role="img" aria-label="Stylised red sports car illustration"><defs><linearGradient id="paint" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ff8a74"/><stop offset=".35" stop-color="#e82c25"/><stop offset="1" stop-color="#6e1011"/></linearGradient><linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#a7c2d5" stop-opacity=".7"/><stop offset="1" stop-color="#1c2a38"/></linearGradient></defs><ellipse cx="388" cy="321" rx="280" ry="28" fill="#000" opacity=".65"/><path d="M83 264 L102 215 Q115 197 174 190 L263 176 L335 110 Q356 91 398 93 L505 104 Q535 110 563 143 L616 193 L670 210 Q687 218 694 243 L689 278 L642 293 L126 294 L83 281Z" fill="url(#paint)" stroke="#ff9387" stroke-opacity=".55" stroke-width="3"/><path d="M282 178 L348 121 Q361 108 395 110 L481 117 Q510 121 530 150 L550 181Z" fill="url(#glass)" stroke="#f9b1a6" stroke-opacity=".5" stroke-width="3"/><path d="M358 117 L344 181 M486 119 L511 181" stroke="#141c25" stroke-width="8"/><path d="M113 217 L206 206 L251 187 L313 187" fill="none" stroke="#ffb7a9" stroke-width="4" opacity=".55"/><path d="M558 190 L626 204 L673 219" fill="none" stroke="#ffb3a9" stroke-width="3" opacity=".5"/><path d="M89 261 L126 257 L160 266 L156 278 L91 278Z" fill="#ffebca"/><path d="M641 258 L681 249 L684 264 L646 276Z" fill="#ff423d"/><path d="M77 282 L695 282" stroke="#120d0d" stroke-width="12"/><g fill="#090d12" stroke="#98a2aa" stroke-width="5"><circle cx="213" cy="285" r="54"/><circle cx="213" cy="285" r="27" fill="#343e48"/><circle cx="568" cy="285" r="54"/><circle cx="568" cy="285" r="27" fill="#343e48"/></g><g stroke="#c6d0d7" stroke-width="5"><path d="M213 258 V312 M186 285 H240 M194 266 L232 304 M232 266 L194 304"/><path d="M568 258 V312 M541 285 H595 M549 266 L587 304 M587 266 L549 304"/></g><path d="M123 299 L656 299" stroke="#ff5449" stroke-width="3" opacity=".8"/><path d="M284 188 L540 188" stroke="#fff" stroke-width="2" opacity=".3"/></svg><div class="hero-caption"><span>2008 / THE ARCHIVE</span><span>01 — 08 / REDLINE SYSTEM</span></div></div>
+  </div>
+  <div class="stats"><div class="stat"><strong id="countCars">—</strong><span>Cars in the archive</span></div><div class="stat"><strong id="countMakes">—</strong><span>Manufacturers</span></div><div class="stat"><strong id="countFavorites">0</strong><span>Your favourites</span></div><div class="stat"><strong id="countBuilds">0</strong><span>Saved builds</span></div></div>
+  <div class="feature-grid"><div class="feature"><div class="eyebrow">01 / FIND YOUR ERA</div><h3>Every shape. Every badge. One year.</h3><p>From hot hatches and executive saloons to supercars, 4x4s and pickups. Search by manufacturer, model, body style or market.</p><button class="btn small" data-page="archive">BROWSE THE CATALOGUE ↗</button></div><div class="feature"><div class="eyebrow">02 / MAKE IT YOURS</div><h3>Enter the 3D garage.</h3><p>Paint, wheels, ride height, tint, aero details and lighting. Build a concept version of your favourite 2008 ride.</p><button class="btn small secondary" id="heroGarage">OPEN CUSTOMISER ↗</button></div></div>
+</section>
+<section class="page" id="archive">
+  <div class="sectionhead"><div><div class="eyebrow">DATABASE / 2008</div><h2>THE ARCHIVE</h2></div><p>A curated starter catalogue of production cars from the 2008 model-year and calendar-year era. Search it, favourite it, compare it or send it to the garage.</p></div>
+  <div class="filters"><div class="field"><label for="searchCars">Search make or model</label><input id="searchCars" type="search" placeholder="Try Nissan, M3, GT-R…"></div><div class="field"><label for="filterBody">Body style</label><select id="filterBody"><option value="all">All body styles</option><option>Hatchback</option><option>Saloon / Sedan</option><option>Estate / Wagon</option><option>Coupe</option><option>Convertible</option><option>Sports car</option><option>Supercar</option><option>SUV / 4x4</option><option>MPV</option><option>Pickup</option></select></div><div class="field"><label for="filterRegion">Market</label><select id="filterRegion"><option value="all">All markets</option><option>North America</option><option>Europe</option><option>Asia-Pacific</option><option>Global</option></select></div><div class="field"><label for="filterScope">Year context</label><select id="filterScope"><option value="all">Both scopes</option><option value="MY08">2008 model year</option><option value="CY08">Calendar 2008</option></select></div></div>
+  <div class="archive-meta"><span><b id="visibleCount">0</b> VEHICLES DISPLAYED</span><span>SELECT UP TO 3 TO COMPARE</span></div><div class="car-grid" id="carGrid"></div>
+  <div class="note">Coverage note: this is a broad, curated catalogue, not a verified list of every vehicle built worldwide. “2008 model year” and “made/sold during calendar 2008” are different definitions and vary by market. Unknown specifications are left blank rather than guessed. <a href="https://www.ranker.com/list/list-of-all-cars-made-in-2008/reference" target="_blank" rel="noopener">Starting index ↗</a></div>
+</section>
+<section class="page" id="garage">
+  <div class="sectionhead"><div><div class="eyebrow">PERSONAL WORKSHOP / LOCAL SAVE</div><h2>MY GARAGE</h2></div><p>Your saved designs and favourites stay on this device in this browser. No account, login or cloud database.</p></div>
+  <div class="garage-layout"><div class="panel"><div class="eyebrow">YOUR BUILDS</div><h3>Saved setups</h3><p class="panel-sub">Build a look in the 3D bay, give it a name, then save it here. You can reload or remove a build at any time.</p><div id="savedBuilds" class="saved-list"></div></div><div class="panel"><div class="eyebrow">FAVOURITES</div><h3>Your shortlist</h3><p class="panel-sub">Cars you have starred in the archive appear here.</p><div id="favoriteList" class="saved-list"></div></div></div>
+  <div class="panel" style="margin-top:15px"><div class="eyebrow">MISSING FROM THE ARCHIVE?</div><h3>Suggest a car</h3><p class="panel-sub">Add a missing vehicle to your local pending suggestions list. Suggestions are not automatically treated as verified entries.</p><form id="suggestForm" style="display:grid;grid-template-columns:1fr 1fr auto;gap:9px;margin-top:12px"><input class="textinput" id="suggestMake" placeholder="Manufacturer" required><input class="textinput" id="suggestModel" placeholder="Model" required><button class="btn small" type="submit">ADD SUGGESTION</button></form><div id="suggestions" class="saved-list"></div></div>
+</section>
+<section class="page" id="about">
+  <div class="sectionhead"><div><div class="eyebrow">SYSTEM NOTES / ABOUT</div><h2>THE YEAR, THE CARS.</h2></div><p>08 REDLINE is a fan-made vehicle archive and visual customiser. It is a starting point for exploring the 2008 automotive era.</p></div>
+  <div class="about-grid"><div class="panel"><div class="eyebrow">YEAR DEFINITIONS</div><h3>Two ways to say “2008”.</h3><p class="panel-sub"><b style="color:#fff">2008 model year (MY08):</b> a manufacturer’s model-year designation. Depending on the country, a model-year vehicle can be built or sold before the calendar year begins.<br><br><b style="color:#fff">Calendar 2008 (CY08):</b> a vehicle was being produced or sold during the actual calendar year 2008. A car might be CY08 but carry another model-year label.<br><br>For that reason, the catalogue marks its year scope and market where possible. Do not read it as a universal certification of production dates.</p></div><div class="panel"><div class="eyebrow">REFERENCE STARTING POINTS</div><h3>Explore the year.</h3><p class="panel-sub">These links are useful starting points for checking model names and year coverage. Always verify details against manufacturer history or reliable regional records.</p><a class="source-link" href="https://www.ranker.com/list/list-of-all-cars-made-in-2008/reference" target="_blank" rel="noopener">2008 car index <span>↗</span></a><a class="source-link" href="https://motoralbum.com/years/2008/" target="_blank" rel="noopener">MotorAlbum / 2008 <span>↗</span></a><a class="source-link" href="https://www.automobile-catalog.com/" target="_blank" rel="noopener">Automobile-Catalog archive <span>↗</span></a></div></div>
+  <div class="note">3D vehicles are procedural concept previews, not exact digital scans of each real car. Paint, wheel and styling controls change the preview geometry/materials; they do not represent certified parts or road-legal modification advice. The app has no performance tuning, racing or driving instructions. Saved data stays in local browser storage.</div>
+</section>
+<div class="footer"><span>08 REDLINE / THE 2008 CAR ARCHIVE</span><span>LOCAL-FIRST • LIGHTWEIGHT • CONCEPT VISUALS</span><span>© 2008 / ALL SYSTEMS STYLISED</span></div>
+</main>
+<div class="comparebar" id="comparebar"><span><b id="compareN">0</b> / 3 SELECTED</span><button class="btn small" id="openCompare">COMPARE CARS ↗</button><button class="ghost" id="clearCompare">CLEAR</button></div>
+<div class="modal" id="customModal"><div class="modalbox"><div class="modalhead"><strong>GARAGE / 3D CUSTOMISER</strong><button class="iconbtn" data-close="customModal">✕</button></div><div class="modalbody"><div class="custom-layout"><div><div class="viewer-wrap"><div class="viewer-label">CONCEPT RENDER / ORBIT VIEW</div><div id="scene3d"></div><div class="viewer-fallback" id="viewerFallback"><div><svg viewBox="0 0 500 200"><path d="M34 132 L58 89 L150 73 L210 27 L323 32 L393 79 L454 99 L466 139 L420 146 L76 146Z" fill="#d7372e" stroke="#ff9187" stroke-width="3"/><path d="M170 77 L220 39 L312 41 L360 79Z" fill="#253542"/><circle cx="136" cy="144" r="31" fill="#090c0f" stroke="#aaa" stroke-width="5"/><circle cx="375" cy="144" r="31" fill="#090c0f" stroke="#aaa" stroke-width="5"/></svg><p>3D engine unavailable in this browser.<br>The customisation controls still work in this concept preview.</p></div></div><div class="viewer-foot"><span>DRAG TO ROTATE • SCROLL TO ZOOM</span><span id="viewerModel">—</span></div></div><div class="custom-foot"><button class="btn small" id="resetBuild">RESET LOOK</button><button class="btn small secondary" id="saveBuild">SAVE BUILD ↗</button><button class="btn small ghostbtn" id="spinToggle">AUTO ROTATE: ON</button></div><p class="panel-sub" style="margin:10px 2px 0">Stylised 3D concept model. It changes silhouette by body type and responds to your styling controls; it is not an exact scan of the selected vehicle.</p></div><div class="controls">
+  <div class="control-group"><div class="control-head">BODY PAINT <em id="paintName">TORCH RED</em></div><div class="swatches" id="paintSwatches"><button class="swatch selected" style="background:#b51f25" data-color="#b51f25" title="Torch red"></button><button class="swatch" style="background:#e8e6df" data-color="#e8e6df" title="Pearl white"></button><button class="swatch" style="background:#15191d" data-color="#15191d" title="Midnight black"></button><button class="swatch" style="background:#536b87" data-color="#536b87" title="Steel blue"></button><button class="swatch" style="background:#6b7077" data-color="#6b7077" title="Graphite"></button><button class="swatch" style="background:#277253" data-color="#277253" title="British green"></button><input id="customPaint" type="color" value="#b51f25" title="Custom paint" style="width:29px;height:29px;padding:0;border:0;background:transparent"></div></div>
+  <div class="control-group"><div class="control-head">WHEEL PACKAGE</div><select id="rimStyle"><option value="5">5-spoke alloy</option><option value="mesh">Mesh / multi-spoke</option><option value="disc">Solid disc</option></select><div style="height:8px"></div><div class="control-head">RIM FINISH</div><input id="rimColor" type="color" value="#c5ccd2" style="width:100%;height:32px;background:transparent;border:0;padding:0"></div>
+  <div class="control-group"><div class="control-head">WHEEL SIZE <em id="wheelVal">18 in</em></div><input id="wheelSize" type="range" min="14" max="22" value="18"></div>
+  <div class="control-group"><div class="control-head">RIDE HEIGHT <em id="rideVal">STANDARD</em></div><input id="rideHeight" type="range" min="-8" max="12" value="0"></div>
+  <div class="control-group"><div class="control-head">GLASS TINT <em id="tintVal">35%</em></div><input id="tint" type="range" min="0" max="90" value="35"></div>
+  <div class="control-group"><div class="control-head">AERO / DETAILS</div><div class="toggles"><button class="toggle" data-toggle="spoiler">SPOILER</button><button class="toggle" data-toggle="splitter">SPLITTER</button><button class="toggle" data-toggle="skirts">SIDE SKIRTS</button><button class="toggle on" data-toggle="stripe">RACING STRIPE</button><button class="toggle on" data-toggle="lights">HEADLIGHTS</button><button class="toggle" data-toggle="glow">UNDERGLOW</button></div></div>
+  <div class="control-group"><div class="control-head">UNDERGLOW COLOUR</div><input id="glowColor" type="color" value="#ff3434" style="width:100%;height:32px;background:transparent;border:0;padding:0"></div>
+  </div></div></div></div></div>
+<div class="modal" id="detailModal"><div class="modalbox" style="max-width:780px"><div class="modalhead"><strong>VEHICLE / ARCHIVE RECORD</strong><button class="iconbtn" data-close="detailModal">✕</button></div><div class="modalbody" id="detailBody"></div></div></div>
+<div class="modal" id="compareModal"><div class="modalbox"><div class="modalhead"><strong>COMPARISON / SIDE BY SIDE</strong><button class="iconbtn" data-close="compareModal">✕</button></div><div class="modalbody" id="compareBody"></div></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const rawCars = `
+Acura|TL|North America|MY08
+Acura|TSX|North America|MY08
+Acura|RL|North America|MY08
+Acura|MDX|North America|MY08
+Acura|RDX|North America|MY08
+Acura|CSX|North America|MY08
+Alfa Romeo|147|Europe|CY08
+Alfa Romeo|159|Europe|CY08
+Alfa Romeo|Brera|Europe|CY08
+Alfa Romeo|Spider|Europe|CY08
+Alfa Romeo|GT|Europe|CY08
+Alfa Romeo|8C Competizione|Global|CY08
+Aston Martin|V8 Vantage|Global|CY08
+Aston Martin|DB9|Global|CY08
+Aston Martin|DBS|Global|CY08
+Aston Martin|Vanquish|Global|CY08
+Audi|A3|Europe|CY08
+Audi|A4|Global|MY08
+Audi|A5|Global|MY08
+Audi|A6|Global|MY08
+Audi|A8|Global|MY08
+Audi|TT|Global|MY08
+Audi|R8|Global|CY08
+Audi|Q7|Global|MY08
+Audi|RS4|Europe|CY08
+Audi|S5|Global|MY08
+Audi|RS6|Europe|CY08
+Bentley|Continental GT|Global|CY08
+Bentley|Continental GTC|Global|CY08
+Bentley|Flying Spur|Global|CY08
+Bentley|Arnage|Global|CY08
+BMW|1 Series|Global|MY08
+BMW|3 Series|Global|MY08
+BMW|5 Series|Global|MY08
+BMW|6 Series|Global|MY08
+BMW|7 Series|Global|MY08
+BMW|X3|Global|MY08
+BMW|X5|Global|MY08
+BMW|X6|Global|CY08
+BMW|Z4|Global|MY08
+BMW|M3|Global|MY08
+BMW|M5|Global|MY08
+BMW|M6|Global|MY08
+Bugatti|Veyron 16.4|Global|CY08
+Buick|LaCrosse|North America|MY08
+Buick|Lucerne|North America|MY08
+Buick|Enclave|North America|MY08
+Cadillac|CTS|North America|MY08
+Cadillac|STS|North America|MY08
+Cadillac|DTS|North America|MY08
+Cadillac|Escalade|North America|MY08
+Cadillac|SRX|North America|MY08
+Cadillac|XLR|North America|MY08
+Chevrolet|Aveo|Global|MY08
+Chevrolet|Cobalt|North America|MY08
+Chevrolet|Impala|North America|MY08
+Chevrolet|Malibu|North America|MY08
+Chevrolet|Corvette|Global|MY08
+Chevrolet|Tahoe|North America|MY08
+Chevrolet|Silverado|North America|MY08
+Chevrolet|Captiva|Europe|CY08
+Chrysler|300|North America|MY08
+Chrysler|Sebring|North America|MY08
+Chrysler|PT Cruiser|North America|MY08
+Chrysler|Town & Country|North America|MY08
+Citroën|C1|Europe|CY08
+Citroën|C2|Europe|CY08
+Citroën|C3|Europe|CY08
+Citroën|C4|Europe|CY08
+Citroën|C5|Europe|CY08
+Citroën|C6|Europe|CY08
+Citroën|C8|Europe|CY08
+Citroën|Berlingo|Europe|CY08
+Dodge|Avenger|North America|MY08
+Dodge|Caliber|North America|MY08
+Dodge|Charger|North America|MY08
+Dodge|Challenger|North America|MY08
+Dodge|Viper|North America|MY08
+Dodge|Nitro|North America|MY08
+Dodge|Ram|North America|MY08
+Ferrari|F430|Global|CY08
+Ferrari|F430 Spider|Global|CY08
+Ferrari|430 Scuderia|Global|CY08
+Ferrari|599 GTB Fiorano|Global|CY08
+Ferrari|612 Scaglietti|Global|CY08
+Ferrari|California|Global|CY08
+Fiat|500|Europe|CY08
+Fiat|Panda|Europe|CY08
+Fiat|Grande Punto|Europe|CY08
+Fiat|Bravo|Europe|CY08
+Fiat|Croma|Europe|CY08
+Ford|Fiesta|Europe|CY08
+Ford|Focus|Global|MY08
+Ford|Mondeo|Europe|CY08
+Ford|Fusion|North America|MY08
+Ford|Mustang|North America|MY08
+Ford|Taurus|North America|MY08
+Ford|Escape|North America|MY08
+Ford|Explorer|North America|MY08
+Ford|F-150|North America|MY08
+Ford|Ranger|Global|MY08
+Ford|S-Max|Europe|CY08
+Ford|Galaxy|Europe|CY08
+Ford|Kuga|Europe|CY08
+Holden|Commodore|Asia-Pacific|CY08
+Holden|Barina|Asia-Pacific|CY08
+Holden|Astra|Asia-Pacific|CY08
+Holden|Captiva|Asia-Pacific|CY08
+Holden|Statesman|Asia-Pacific|CY08
+Honda|Civic|Global|MY08
+Honda|Accord|Global|MY08
+Honda|Jazz|Global|CY08
+Honda|CR-V|Global|MY08
+Honda|FR-V|Europe|CY08
+Honda|Legend|Global|MY08
+Honda|S2000|Global|MY08
+Hyundai|i10|Global|CY08
+Hyundai|i30|Europe|CY08
+Hyundai|Elantra|North America|MY08
+Hyundai|Sonata|Global|MY08
+Hyundai|Tucson|Global|MY08
+Hyundai|Santa Fe|Global|MY08
+Hyundai|Genesis|Asia-Pacific|CY08
+Infiniti|G35|North America|MY08
+Infiniti|G37|North America|MY08
+Infiniti|M35|North America|MY08
+Infiniti|EX35|North America|MY08
+Infiniti|FX35|North America|MY08
+Jaguar|XF|Global|CY08
+Jaguar|XJ|Global|MY08
+Jaguar|XK|Global|MY08
+Jaguar|S-Type|Global|MY08
+Jaguar|X-Type|Global|MY08
+Jeep|Compass|North America|MY08
+Jeep|Patriot|North America|MY08
+Jeep|Wrangler|Global|MY08
+Jeep|Grand Cherokee|Global|MY08
+Jeep|Commander|North America|MY08
+Jeep|Liberty|North America|MY08
+Kia|Picanto|Global|CY08
+Kia|Rio|Global|MY08
+Kia|cee'd|Europe|CY08
+Kia|Cerato|Asia-Pacific|CY08
+Kia|Magentis|Global|MY08
+Kia|Sportage|Global|MY08
+Kia|Sorento|Global|MY08
+Kia|Carnival|Global|MY08
+Lamborghini|Gallardo|Global|CY08
+Lamborghini|Murciélago|Global|CY08
+Lamborghini|Reventón|Global|CY08
+Land Rover|Defender|Global|CY08
+Land Rover|Discovery 3|Global|CY08
+Land Rover|Freelander 2|Global|CY08
+Land Rover|Range Rover Sport|Global|CY08
+Land Rover|Range Rover|Global|CY08
+Lexus|IS|Global|MY08
+Lexus|GS|Global|MY08
+Lexus|LS|Global|MY08
+Lexus|ES|North America|MY08
+Lexus|RX|Global|MY08
+Lexus|GX|North America|MY08
+Lexus|LX|Global|MY08
+Lincoln|MKX|North America|MY08
+Lincoln|MKZ|North America|MY08
+Lincoln|MKS|North America|MY08
+Lincoln|Navigator|North America|MY08
+Lotus|Elise|Global|CY08
+Lotus|Exige|Global|CY08
+Lotus|Europa S|Europe|CY08
+Maserati|GranTurismo|Global|CY08
+Maserati|Quattroporte|Global|CY08
+Maserati|GranSport|Global|CY08
+Mazda|Mazda2|Global|CY08
+Mazda|Mazda3|Global|MY08
+Mazda|Mazda5|Global|MY08
+Mazda|Mazda6|Global|MY08
+Mazda|MX-5|Global|MY08
+Mazda|RX-8|Global|MY08
+Mazda|CX-7|Global|MY08
+Mazda|CX-9|North America|MY08
+Mercedes-Benz|A-Class|Europe|CY08
+Mercedes-Benz|B-Class|Europe|CY08
+Mercedes-Benz|C-Class|Global|MY08
+Mercedes-Benz|E-Class|Global|MY08
+Mercedes-Benz|S-Class|Global|MY08
+Mercedes-Benz|CL-Class|Global|MY08
+Mercedes-Benz|CLK-Class|Global|MY08
+Mercedes-Benz|SL|Global|MY08
+Mercedes-Benz|SLK|Global|MY08
+Mercedes-Benz|CLS|Global|MY08
+Mercedes-Benz|M-Class|Global|MY08
+Mercedes-Benz|GL-Class|Global|MY08
+Mercedes-Benz|G-Class|Global|MY08
+MINI|Hatch|Global|MY08
+MINI|Clubman|Global|CY08
+Mitsubishi|Colt|Global|CY08
+Mitsubishi|Lancer|Global|MY08
+Mitsubishi|Lancer Evolution X|Global|MY08
+Mitsubishi|Outlander|Global|MY08
+Mitsubishi|Pajero|Global|CY08
+Mitsubishi|Eclipse|North America|MY08
+Mitsubishi|Grandis|Europe|CY08
+Nissan|Micra|Global|CY08
+Nissan|Note|Europe|CY08
+Nissan|Tiida|Asia-Pacific|CY08
+Nissan|Qashqai|Europe|CY08
+Nissan|X-Trail|Global|MY08
+Nissan|Murano|North America|MY08
+Nissan|Pathfinder|Global|MY08
+Nissan|Navara|Global|CY08
+Nissan|350Z|Global|MY08
+Nissan|GT-R|Global|CY08
+Nissan|Altima|North America|MY08
+Nissan|Maxima|North America|MY08
+Opel|Corsa|Europe|CY08
+Opel|Astra|Europe|CY08
+Opel|Insignia|Europe|CY08
+Opel|Vectra|Europe|CY08
+Opel|Zafira|Europe|CY08
+Opel|Meriva|Europe|CY08
+Opel|Antara|Europe|CY08
+Peugeot|107|Europe|CY08
+Peugeot|207|Europe|CY08
+Peugeot|308|Europe|CY08
+Peugeot|407|Europe|CY08
+Peugeot|607|Europe|CY08
+Peugeot|4007|Europe|CY08
+Peugeot|807|Europe|CY08
+Pontiac|G5|North America|MY08
+Pontiac|G6|North America|MY08
+Pontiac|G8|North America|MY08
+Pontiac|Solstice|North America|MY08
+Pontiac|Vibe|North America|MY08
+Porsche|911|Global|MY08
+Porsche|Boxster|Global|MY08
+Porsche|Cayman|Global|MY08
+Porsche|Cayenne|Global|MY08
+Renault|Twingo|Europe|CY08
+Renault|Clio|Europe|CY08
+Renault|Modus|Europe|CY08
+Renault|Mégane|Europe|CY08
+Renault|Laguna|Europe|CY08
+Renault|Scénic|Europe|CY08
+Renault|Kangoo|Europe|CY08
+Saab|9-3|Global|MY08
+Saab|9-5|Global|MY08
+Saab|9-7X|North America|MY08
+Saturn|Astra|North America|MY08
+Saturn|Aura|North America|MY08
+Saturn|Sky|North America|MY08
+Saturn|Vue|North America|MY08
+Scion|xB|North America|MY08
+Scion|tC|North America|MY08
+Scion|xD|North America|MY08
+SEAT|Ibiza|Europe|CY08
+SEAT|Leon|Europe|CY08
+SEAT|Toledo|Europe|CY08
+SEAT|Altea|Europe|CY08
+SEAT|Alhambra|Europe|CY08
+Škoda|Fabia|Europe|CY08
+Škoda|Octavia|Europe|CY08
+Škoda|Superb|Europe|CY08
+Škoda|Roomster|Europe|CY08
+Smart|fortwo|Global|MY08
+Subaru|Impreza|Global|MY08
+Subaru|WRX|Global|MY08
+Subaru|WRX STI|Global|MY08
+Subaru|Legacy|Global|MY08
+Subaru|Outback|Global|MY08
+Subaru|Forester|Global|MY08
+Subaru|Tribeca|North America|MY08
+Suzuki|Swift|Global|CY08
+Suzuki|SX4|Global|MY08
+Suzuki|Grand Vitara|Global|MY08
+Suzuki|Jimny|Global|CY08
+Suzuki|Splash|Europe|CY08
+Toyota|Aygo|Europe|CY08
+Toyota|Yaris|Global|MY08
+Toyota|Corolla|Global|MY08
+Toyota|Auris|Europe|CY08
+Toyota|Avensis|Europe|CY08
+Toyota|Camry|Global|MY08
+Toyota|Prius|Global|MY08
+Toyota|RAV4|Global|MY08
+Toyota|Highlander|North America|MY08
+Toyota|Land Cruiser|Global|MY08
+Toyota|Hilux|Global|CY08
+Toyota|Tacoma|North America|MY08
+Toyota|Tundra|North America|MY08
+Toyota|4Runner|North America|MY08
+Toyota|FJ Cruiser|North America|MY08
+Toyota|Sienna|North America|MY08
+Volkswagen|Polo|Europe|CY08
+Volkswagen|Golf|Global|MY08
+Volkswagen|Jetta|Global|MY08
+Volkswagen|Passat|Global|MY08
+Volkswagen|Touran|Europe|CY08
+Volkswagen|Tiguan|Global|CY08
+Volkswagen|Touareg|Global|MY08
+Volkswagen|Eos|Global|MY08
+Volkswagen|Scirocco|Europe|CY08
+Volvo|C30|Global|MY08
+Volvo|S40|Global|MY08
+Volvo|S60|Global|MY08
+Volvo|S80|Global|MY08
+Volvo|V50|Global|MY08
+Volvo|V70|Global|MY08
+Volvo|XC70|Global|MY08
+Volvo|XC90|Global|MY08
+`.trim();
+function bodyType(make,model){
+ const m=model.toLowerCase();
+ if(/f-150|silverado|ram|ranger|navara|hilux|tacoma|tundra/.test(m)) return 'Pickup';
+ if(/town & country|carnival|voyager|alhambra|zafira|c8|807|s-max|galaxy|scénic|scenic|grandis|touran|sienna/.test(m)) return 'MPV';
+ if(/mdx|rdx|q7|x3|x5|x6|enclave|escalade|srt|srx|captiva|tahoe|escape|explorer|highlander|rav4|land cruiser|4runner|fj cruiser|tucson|santa fe|pathfinder|murano|x-trail|qashqai|outlander|pajero|grand vitara|wrangler|compass|patriot|grand cherokee|commander|liberty|freelander|discovery|range rover|defender|cayenne|touareg|tiguan|forester|tribeca|tribeca|cx-7|cx-9|rx|gx|lx|m-class|gl-class|g-class|navigator|mkx|vue|torrent|antara/.test(m)) return 'SUV / 4x4';
+ if(/spider|convertible|roadster|slk|sl$|z4|s2000|mx-5|miata|c70/.test(m)) return 'Convertible';
+ if(/veyron|reventón|reventon|gallardo|murciélago|murcielago|r8|8c competizione|430 scuderia|f430|599|california|dbs|db9|vanquish|viper|gt-r|911|elise|exige|s5|rs5/.test(m)) return 'Supercar';
+ if(/coupe|brera|gt$|xk|tt$|350z|eclipse|solstice|cayman|clk|cl-class|eos|scirocco|gran turismo|granturismo|tC$|tc$|6 series|m6|m3|m4/.test(m)) return 'Coupe';
+ if(/wagon|estate|avant|touring|sportwagon|outback|v50|v70|xc70|clubman|roomster/.test(m)) return 'Estate / Wagon';
+ if(/hatch|hatchback|mini|polo|golf|fiesta|corsa|ibiza|fabia|swift|fortwo|aygo|yaris|micra|note|picanto|rio|i10|i30|colt|107|207|308|c1|c2|c3|c4|civic|mazda2|mazda3|auris|xB$|xd$|xD$/.test(m)) return 'Hatchback';
+ if(/mustang|challenger|corvette|350z|911|viper|s2000|gt-r|gran turismo|granturismo|brera|exige|elise|solstice|mx-5/.test(m)) return 'Sports car';
+ return 'Saloon / Sedan';
+}
+const cars=rawCars.split('\n').map((line,i)=>{const [make,model,region,scope]=line.split('|');return{id:i+1,make,model,region,scope,body:bodyType(make,model),description:`${model} from ${make}'s 2008-era range. A ${bodyType(make,model).toLowerCase()} entry in this curated year archive.`,power:null,engine:null}});
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const read=(key,def)=>{try{return JSON.parse(localStorage.getItem(key))??def}catch{return def}};
+let favorites=read('redline-favs',[]),builds=read('redline-builds',[]),suggestions=read('redline-suggestions',[]),compareSet=[],activeCar=cars[0],opts={paint:'#b51f25',rimColor:'#c5ccd2',rimStyle:'5',wheelSize:18,rideHeight:0,tint:35,spoiler:false,splitter:false,skirts:false,stripe:true,lights:true,glow:false,glowColor:'#ff3434'},renderer=null,scene=null,camera=null,carRoot=null,animFrame=0,autoRotate=true,threeLoaded=false;
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('show'),2300)}
+function persist(){localStorage.setItem('redline-favs',JSON.stringify(favorites));localStorage.setItem('redline-builds',JSON.stringify(builds));localStorage.setItem('redline-suggestions',JSON.stringify(suggestions));updateCounts()}
+function updateCounts(){$('#countCars').textContent=cars.length.toLocaleString();$('#countMakes').textContent=new Set(cars.map(c=>c.make)).size;$('#countFavorites').textContent=favorites.length;$('#countBuilds').textContent=builds.length}
+function artSVG(){return `<svg viewBox="0 0 360 130" aria-hidden="true"><defs><linearGradient id="cg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ff796e"/><stop offset=".45" stop-color="#d72d27"/><stop offset="1" stop-color="#641416"/></linearGradient></defs><ellipse cx="180" cy="111" rx="140" ry="10" fill="#000" opacity=".55"/><path d="M31 91 L42 70 Q50 59 80 56 L121 50 L151 23 Q159 16 180 17 L231 23 Q250 26 266 47 L292 65 L323 75 Q334 79 337 94 L330 105 L47 106 L31 99Z" fill="url(#cg)" stroke="#ff8d82" stroke-opacity=".6" stroke-width="2"/><path d="M132 51 L160 27 Q166 23 182 24 L226 29 Q242 31 253 49 L260 57 L123 57Z" fill="#243746" stroke="#e6b2ab" stroke-opacity=".6" stroke-width="2"/><path d="M178 24 L174 57 M226 29 L241 57" stroke="#111a20" stroke-width="5"/><path d="M39 77 L74 75 L90 82 L84 91 L35 91Z" fill="#ffe2bd"/><path d="M298 81 L329 84 L331 94 L300 96Z" fill="#ff574c"/><g fill="#070a0d" stroke="#9eabb4" stroke-width="3"><circle cx="100" cy="103" r="24"/><circle cx="272" cy="103" r="24"/><circle cx="100" cy="103" r="10" fill="#68737c"/><circle cx="272" cy="103" r="10" fill="#68737c"/></g><path d="M100 89 V117 M86 103 H114 M272 89 V117 M258 103 H286" stroke="#d2dbe0" stroke-width="3"/></svg>`}
+function renderCars(){const q=$('#searchCars').value.trim().toLowerCase(),body=$('#filterBody').value,region=$('#filterRegion').value,scope=$('#filterScope').value;const filtered=cars.filter(c=>(!q||`${c.make} ${c.model}`.toLowerCase().includes(q))&&(body==='all'||c.body===body)&&(region==='all'||c.region===region)&&(scope==='all'||c.scope===scope));$('#visibleCount').textContent=filtered.length;$('#carGrid').innerHTML=filtered.length?filtered.map(c=>`<article class="car-card"><div class="car-visual"><span class="year-chip">${c.scope==='MY08'?'MODEL YEAR 08':'CALENDAR 08'}</span><div class="card-actions"><button class="${favorites.includes(c.id)?'on':''}" title="Favourite" data-fav="${c.id}">♥</button><button class="${compareSet.includes(c.id)?'on':''}" title="Compare" data-compare="${c.id}">＋</button></div>${artSVG()}</div><div class="car-info"><div class="make">${c.make}</div><h3>${c.model}</h3><div class="tags"><span class="tag">${c.body}</span><span class="tag">${c.region}</span></div><div class="card-bottom"><button class="btn tiny" data-custom="${c.id}">CUSTOMISE ↗</button><button class="btn tiny secondary" data-detail="${c.id}">DETAILS</button></div></div></article>`).join(''):'<div class="empty" style="grid-column:1/-1">No cars match those filters. Try another model, make or body style.</div>';}
+function goPage(id){$$('.page').forEach(p=>p.classList.toggle('active',p.id===id));$$('.nav [data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='garage')renderGarage()}
+function updateCompare(){ $('#compareN').textContent=compareSet.length;$('#comparebar').classList.toggle('show',compareSet.length>0);renderCars() }
+function toggleFav(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];persist();renderCars();renderGarage();toast(favorites.includes(id)?'Added to favourites':'Removed from favourites')}
+function toggleCompare(id){if(compareSet.includes(id))compareSet=compareSet.filter(x=>x!==id);else if(compareSet.length<3)compareSet.push(id);else{toast('Compare is limited to three vehicles');return}updateCompare()}
+function openDetails(id){const c=cars.find(x=>x.id===id);if(!c)return;$('#detailBody').innerHTML=`<div class="detail-grid"><div class="detail-visual">${artSVG()}</div><div><div class="eyebrow">${c.make.toUpperCase()} / ARCHIVE RECORD</div><h2 style="font-size:42px;letter-spacing:-.07em;margin:9px 0 6px">${c.model}</h2><div class="tags"><span class="tag">${c.body}</span><span class="tag">${c.region}</span><span class="tag">${c.scope==='MY08'?'2008 MODEL YEAR':'CALENDAR 2008'}</span></div><p class="panel-sub" style="margin-top:14px">${c.description}</p><div class="detail-stats"><div class="detail-stat"><small>Year scope</small><b>${c.scope==='MY08'?'2008 model year':'Produced / sold during 2008'}</b></div><div class="detail-stat"><small>Market</small><b>${c.region}</b></div><div class="detail-stat"><small>Engine</small><b>Not listed</b></div><div class="detail-stat"><small>Performance specs</small><b>Not listed</b></div></div><p class="panel-sub">This is an archive entry, not a verified trim-level specification sheet. Details can differ by market.</p><div class="hero-actions"><button class="btn small" data-custom="${c.id}">OPEN 3D GARAGE ↗</button><button class="btn small secondary" data-fav="${c.id}">${favorites.includes(c.id)?'♥ SAVED':'♡ FAVOURITE'}</button></div></div></div>`;$('#detailModal').classList.add('open')}
+function renderCompare(){const chosen=compareSet.map(id=>cars.find(c=>c.id===id)).filter(Boolean);$('#compareBody').innerHTML=chosen.length?`<div style="overflow:auto"><table style="width:100%;border-collapse:collapse;min-width:560px"><thead><tr><th style="text-align:left;color:#ff766c;padding:12px">FIELD</th>${chosen.map(c=>`<th style="padding:12px;text-align:left">${c.make}<br><b>${c.model}</b></th>`).join('')}</tr></thead><tbody>${[['Body style',c=>c.body],['Market',c=>c.region],['Year context',c=>c.scope==='MY08'?'2008 model year':'Calendar 2008'],['Engine',c=>'Not listed'],['Power',c=>'Not listed'],['Acceleration',c=>'Not listed']].map(([label,fn])=>`<tr style="border-top:1px solid #ffffff18"><td style="padding:13px;color:#8996a1;font-size:11px">${label}</td>${chosen.map(c=>`<td style="padding:13px;font-size:12px">${fn(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:'<div class="empty">Select vehicles in the archive to compare them.</div>';$('#compareModal').classList.add('open')}
+function renderGarage(){const chosen=cars.filter(c=>favorites.includes(c.id));$('#favoriteList').innerHTML=chosen.length?chosen.map(c=>`<div class="saved-item"><div><strong>${c.make} ${c.model}</strong><small>${c.body} / ${c.region}</small></div><div><button class="btn small secondary" data-custom="${c.id}">GARAGE ↗</button><button class="ghost" data-unfav="${c.id}">REMOVE</button></div></div>`).join(''):'<div class="empty">No favourites yet. Star a vehicle in the archive to add it here.</div>';$('#savedBuilds').innerHTML=builds.length?builds.map((b,i)=>`<div class="saved-item"><div><strong>${escapeHTML(b.name)}</strong><small>${escapeHTML(b.carName)} / ${new Date(b.created).toLocaleDateString()}</small></div><div><button class="btn small secondary" data-loadbuild="${i}">LOAD</button><button class="ghost" data-delbuild="${i}">DELETE</button></div></div>`).join(''):'<div class="empty">No custom builds saved yet.</div>';$('#suggestions').innerHTML=suggestions.length?suggestions.map(s=>`<div class="saved-item"><div><strong>${escapeHTML(s.make)} ${escapeHTML(s.model)}</strong><small>Pending local suggestion</small></div><button class="ghost" data-delsuggest="${s.id}">REMOVE</button></div>`).join(''):'<div class="panel-sub">No pending suggestions.</div>';updateCounts()}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function setControlState(){ $('#customPaint').value=opts.paint;$('#rimColor').value=opts.rimColor;$('#rimStyle').value=opts.rimStyle;$('#wheelSize').value=opts.wheelSize;$('#rideHeight').value=opts.rideHeight;$('#tint').value=opts.tint;$('#glowColor').value=opts.glowColor;$('#wheelVal').textContent=opts.wheelSize+' in';$('#rideVal').textContent=opts.rideHeight<-3?'LOW':opts.rideHeight>4?'RAISED':'STANDARD';$('#tintVal').textContent=opts.tint+'%';$$('[data-toggle]').forEach(b=>b.classList.toggle('on',!!opts[b.dataset.toggle]));$$('#paintSwatches .swatch').forEach(b=>b.classList.toggle('selected',b.dataset.color.toLowerCase()===opts.paint.toLowerCase()));}
+function resetOpts(){opts={paint:'#b51f25',rimColor:'#c5ccd2',rimStyle:'5',wheelSize:18,rideHeight:0,tint:35,spoiler:false,splitter:false,skirts:false,stripe:true,lights:true,glow:false,glowColor:'#ff3434'};setControlState();rebuildCar()}
+function openCustomizer(id){const c=cars.find(x=>x.id===id)||activeCar;activeCar=c;$('#viewerModel').textContent=`${c.make} ${c.model}`;$('#customModal').classList.add('open');setControlState();loadThree().then(ok=>{if(ok){init3D();rebuildCar()}else{$('#scene3d').style.display='none';$('#viewerFallback').style.display='grid'}});}
+function loadThree(){if(window.THREE){threeLoaded=true;return Promise.resolve(true)}if(window._threeLoading)return window._threeLoading;window._threeLoading=new Promise(resolve=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';s.onload=()=>{threeLoaded=true;resolve(true)};s.onerror=()=>resolve(false);document.head.appendChild(s)});return window._threeLoading}
+function init3D(){if(renderer){resize3D();animate3D();return}const host=$('#scene3d');try{renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'low-power'});renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.45));renderer.setSize(host.clientWidth||700,370);renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;host.appendChild(renderer.domElement);scene=new THREE.Scene();scene.fog=new THREE.Fog(0x11161c,12,26);camera=new THREE.PerspectiveCamera(36,(host.clientWidth||700)/370,.1,100);camera.position.set(7,4.3,8.5);camera.lookAt(0,1,0);scene.add(new THREE.HemisphereLight(0xb8c9d8,0x111318,1.35));const key=new THREE.DirectionalLight(0xffffff,2.3);key.position.set(5,8,6);scene.add(key);const rim=new THREE.DirectionalLight(0xff4e3f,1.6);rim.position.set(-6,4,-5);scene.add(rim);const floor=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.MeshStandardMaterial({color:0x11151a,roughness:.9,metalness:.1}));floor.rotation.x=-Math.PI/2;floor.position.y=-.08;scene.add(floor);const grid=new THREE.GridHelper(30,30,0x51322f,0x252a30);grid.position.y=-.065;scene.add(grid);renderer.domElement.addEventListener('pointerdown',pointerDown);renderer.domElement.addEventListener('pointermove',pointerMove);renderer.domElement.addEventListener('pointerup',pointerUp);renderer.domElement.addEventListener('pointercancel',pointerUp);renderer.domElement.addEventListener('wheel',zoom3D,{passive:false});resize3D();animate3D()}catch(e){renderer=null;$('#scene3d').style.display='none';$('#viewerFallback').style.display='grid'}}
+let dragging=false,lastX=0,lastY=0;
+function pointerDown(e){dragging=true;lastX=e.clientX;lastY=e.clientY;renderer?.domElement.setPointerCapture?.(e.pointerId)}function pointerMove(e){if(!dragging||!carRoot)return;const dx=e.clientX-lastX,dy=e.clientY-lastY;carRoot.rotation.y+=dx*.009;carRoot.rotation.x=Math.max(-.35,Math.min(.35,carRoot.rotation.x+dy*.003));lastX=e.clientX;lastY=e.clientY}function pointerUp(){dragging=false}function zoom3D(e){e.preventDefault();camera.position.multiplyScalar(e.deltaY>0?1.07:.93);camera.position.clampLength(6,18)}
+function material(color,metalness=.35,roughness=.3,extra={}){return new THREE.MeshStandardMaterial({color,metalness,roughness,...extra})}
+function addBox(parent,w,h,d,x,y,z,mat){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);m.position.set(x,y,z);parent.add(m);return m}
+function rebuildCar(){if(!renderer||!scene)return;if(carRoot){scene.remove(carRoot);carRoot.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material){if(Array.isArray(o.material))o.material.forEach(m=>m.dispose());else o.material.dispose()}})}carRoot=new THREE.Group();const b=activeCar.body;let L=6.1,W=2.35,H=1.9,roofL=2.85,roofH=.68,wheelX=1.88,baseY=.8; if(b==='SUV / 4x4'){L=6.35;W=2.55;H=2.35;roofL=3.25;roofH=.85;wheelX=2.05;baseY=.9}else if(b==='Pickup'){L=7.0;W=2.5;H=2.25;roofL=2.55;roofH=.78;wheelX=2.25;baseY=.9}else if(b==='MPV'){L=6.3;W=2.45;H=2.3;roofL=3.5;roofH=.85;wheelX=2.05;baseY=.88}else if(b==='Hatchback'){L=5.25;W=2.25;H=1.8;roofL=2.45;roofH=.66;wheelX=1.62;baseY=.75}else if(b==='Estate / Wagon'){L=6.35;W=2.35;H=1.95;roofL=3.6;roofH=.7;wheelX=2.03;baseY=.8}else if(b==='Supercar'||b==='Sports car'){L=6.0;W=2.55;H=1.55;roofL=2.5;roofH=.5;wheelX=1.92;baseY=.67}else if(b==='Convertible'){L=5.7;W=2.4;H=1.62;roofL=2.15;roofH=.45;wheelX=1.78;baseY=.7}else if(b==='Coupe'){L=5.8;W=2.4;H=1.67;roofL=2.5;roofH=.52;wheelX=1.82;baseY=.72}
+ const lift=opts.rideHeight*.018, bodyMat=material(opts.paint,.78,.24),dark=material(0x070a0d,.25,.4),glass=material(0x192b39,.45,.17,{transparent:true,opacity:Math.max(.13,1-opts.tint/100*.82)}),chrome=material(opts.rimColor,.9,.22),rubber=material(0x07090b,.08,.85),lightMat=material(opts.lights?0xffe7bc:0x56453d,.4,.2,{emissive:opts.lights?0xffdba0:0x000000,emissiveIntensity:opts.lights?1.1:0});
+ // Low central chassis and sculpted stacked panels create the car's core body volume.
+ addBox(carRoot,L,.58,W,0,baseY+lift,0,bodyMat);addBox(carRoot,L*.31,.18,W*.985,L*.31,baseY+.30+lift,0,bodyMat);addBox(carRoot,L*.22,.16,W*.97,-L*.34,baseY+.29+lift,0,bodyMat);
+ const cabinY=baseY+.67+lift;addBox(carRoot,roofL,roofH,W*.79,-L*.02,cabinY,0,glass);addBox(carRoot,roofL*.84,.13,W*.83,-L*.02,cabinY+roofH*.53,0,bodyMat);
+ // Pillars and side glass accents.
+ for(const side of [-1,1]){const z=side*W*.405;addBox(carRoot,.09,roofH*.87,.07,-L*.02-roofL*.42,cabinY,.0+z,bodyMat);addBox(carRoot,.09,roofH*.87,.07,-L*.02+roofL*.42,cabinY,.0+z,bodyMat);addBox(carRoot,roofL*.26,roofH*.58,.035,-L*.02,cabinY,z,glass);addBox(carRoot,.22,.16,.18,L*.22,baseY+.5+lift,side*W*.56,dark)}
+ // Windscreen and rear glass panels.
+ addBox(carRoot,.07,roofH*.77,W*.78,L*.02+roofL*.47,cabinY-.02,0,glass).rotation.z=-.25;addBox(carRoot,.07,roofH*.72,W*.77,-L*.02-roofL*.47,cabinY-.03,0,glass).rotation.z=.25;
+ // Pickup bed, SUV roof rails, or convertible open top cues.
+ if(b==='Pickup'){addBox(carRoot,L*.34,.12,W*.75,-L*.27,baseY+.4+lift,0,dark);for(const s of [-1,1])addBox(carRoot,L*.32,.42,.07,-L*.27,baseY+.58+lift,s*W*.39,bodyMat)}
+ if(b==='SUV / 4x4'||b==='Estate / Wagon'||b==='MPV'){for(const s of [-1,1])addBox(carRoot,roofL*.88,.06,.06,-L*.02,cabinY+roofH*.65,s*W*.36,chrome)}
+ if(b==='Convertible'){addBox(carRoot,.18,.5,W*.78,-.1,cabinY-.04,0,bodyMat)}
+ // Front fascia, grille, lamps and rear lamps.
+ addBox(carRoot,.12,.22,W*.55,L*.505,baseY+.02+lift,0,dark);addBox(carRoot,.13,.12,W*.38,L*.515,baseY-.14+lift,0,chrome);
+ for(const s of [-1,1]){addBox(carRoot,.12,.15,.43,L*.50,baseY+.22+lift,s*W*.31,lightMat);addBox(carRoot,.12,.12,.36,-L*.50,baseY+.18+lift,s*W*.32,material(0xff302b,.3,.25,{emissive:0x9a0808,emissiveIntensity:.5}));}
+ // Wheels, alloys and spokes.
+ const radius=.37+(opts.wheelSize-18)*.018, wheelMat=rubber, count=opts.rimStyle==='mesh'?12:opts.rimStyle==='disc'?1:5;
+ for(const x of [-wheelX,wheelX])for(const s of [-1,1]){const wg=new THREE.Group();wg.position.set(x,.50+lift,s*(W*.49));const tire=new THREE.Mesh(new THREE.CylinderGeometry(radius,radius,.24,32),wheelMat);tire.rotation.x=Math.PI/2;wg.add(tire);const face=new THREE.Mesh(new THREE.CylinderGeometry(radius*.68,radius*.68,.255,32),chrome);face.rotation.x=Math.PI/2;face.position.z=s*.012;wg.add(face);const hub=new THREE.Mesh(new THREE.CylinderGeometry(radius*.20,radius*.20,.27,24),dark);hub.rotation.x=Math.PI/2;wg.add(hub);if(opts.rimStyle!=='disc'){for(let i=0;i<count;i++){const spoke=addBox(wg,radius*.10,radius*.58,.055,0,0,0,material(opts.rimColor,.92,.2));spoke.position.set(Math.cos(i*Math.PI*2/count)*radius*.30,Math.sin(i*Math.PI*2/count)*radius*.30,s*.15);spoke.rotation.z=i*Math.PI*2/count;}}const ring=new THREE.Mesh(new THREE.TorusGeometry(radius*.62,.025,6,32),chrome);ring.position.z=s*.155;wg.add(ring);carRoot.add(wg)}
+ if(opts.stripe){addBox(carRoot,L*.96,.015,.24,0,baseY+.302+lift,0,material(0xe9e7e2,.15,.35))}
+ if(opts.splitter)addBox(carRoot,.42,.08,W*1.06,L*.52,baseY-.21+lift,0,dark);
+ if(opts.skirts)for(const s of [-1,1])addBox(carRoot,L*.55,.12,.09,0,baseY-.20+lift,s*W*.51,dark);
+ if(opts.spoiler){addBox(carRoot,.12,.42,.12,-L*.42,baseY+.78+lift,-W*.32,dark);addBox(carRoot,.12,.42,.12,-L*.42,baseY+.78+lift,W*.32,dark);addBox(carRoot,.58,.10,W*.95,-L*.43,baseY+1.0+lift,0,bodyMat)}
+ if(opts.glow){const glow=new THREE.PointLight(new THREE.Color(opts.glowColor),2,7);glow.position.set(0,.15,0);carRoot.add(glow);const gmat=new THREE.MeshBasicMaterial({color:opts.glowColor,transparent:true,opacity:.13,side:THREE.DoubleSide});const plane=new THREE.Mesh(new THREE.PlaneGeometry(L*.78,W*1.05),gmat);plane.rotation.x=-Math.PI/2;plane.position.y=.08+lift;carRoot.add(plane)}
+ carRoot.position.y=0;scene.add(carRoot);carRoot.rotation.y=-.35;
+}
+function animate3D(){if(!renderer)return;cancelAnimationFrame(animFrame);const tick=()=>{if(!renderer||!$('#customModal').classList.contains('open'))return;animFrame=requestAnimationFrame(tick);if(autoRotate&&carRoot&&!dragging)carRoot.rotation.y+=.0025;renderer.render(scene,camera)};tick()}
+function resize3D(){if(!renderer||!camera)return;const host=$('#scene3d');const w=host.clientWidth||700,h=host.clientHeight||370;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}
+function saveBuild(){const name=prompt('Name this build (e.g. Midnight R34)');if(!name)return;builds.unshift({name:name.slice(0,40),carId:activeCar.id,carName:`${activeCar.make} ${activeCar.model}`,opts:{...opts},created:Date.now()});persist();renderGarage();toast('Build saved to My Garage')}
+function loadBuild(index){const b=builds[index];if(!b)return;activeCar=cars.find(c=>c.id===b.carId)||activeCar;opts={...opts,...b.opts};$('#viewerModel').textContent=`${activeCar.make} ${activeCar.model}`;setControlState();openCustomizer(activeCar.id);toast('Build loaded')}
+function closeModal(id){$('#'+id).classList.remove('open');if(id==='customModal')cancelAnimationFrame(animFrame)}
+// Navigation and archive interactions.
+document.addEventListener('click',e=>{const page=e.target.closest('[data-page]');if(page){e.preventDefault();goPage(page.dataset.page)}const fav=e.target.closest('[data-fav]');if(fav)toggleFav(Number(fav.dataset.fav));const comp=e.target.closest('[data-compare]');if(comp)toggleCompare(Number(comp.dataset.compare));const cust=e.target.closest('[data-custom]');if(cust){const id=Number(cust.dataset.custom);closeModal('detailModal');openCustomizer(id)}const det=e.target.closest('[data-detail]');if(det)openDetails(Number(det.dataset.detail));const close=e.target.closest('[data-close]');if(close)closeModal(close.dataset.close);const unf=e.target.closest('[data-unfav]');if(unf)toggleFav(Number(unf.dataset.unfav));const db=e.target.closest('[data-delbuild]');if(db){builds.splice(Number(db.dataset.delbuild),1);persist();renderGarage();toast('Build deleted')}const lb=e.target.closest('[data-loadbuild]');if(lb)loadBuild(Number(lb.dataset.loadbuild));const ds=e.target.closest('[data-delsuggest]');if(ds){suggestions=suggestions.filter(s=>s.id!==Number(ds.dataset.delsuggest));persist();renderGarage()}});
+$('#searchCars').addEventListener('input',renderCars);['filterBody','filterRegion','filterScope'].forEach(id=>$('#'+id).addEventListener('change',renderCars));$('#openCompare').onclick=renderCompare;$('#clearCompare').onclick=()=>{compareSet=[];updateCompare()};$('#navRandom').onclick=()=>{goPage('archive');const c=cars[Math.floor(Math.random()*cars.length)];setTimeout(()=>openDetails(c.id),120)};$('#heroGarage').onclick=()=>openCustomizer(cars.find(c=>c.body==='Sports car'||c.body==='Supercar')?.id||1);
+$('#suggestForm').addEventListener('submit',e=>{e.preventDefault();suggestions.unshift({id:Date.now(),make:$('#suggestMake').value.trim(),model:$('#suggestModel').value.trim()});$('#suggestMake').value='';$('#suggestModel').value='';persist();renderGarage();toast('Suggestion added locally')});
+$$('[data-toggle]').forEach(b=>b.onclick=()=>{opts[b.dataset.toggle]=!opts[b.dataset.toggle];setControlState();rebuildCar()});
+$('#paintSwatches').addEventListener('click',e=>{const b=e.target.closest('[data-color]');if(!b)return;opts.paint=b.dataset.color;$('#paintName').textContent=b.title.toUpperCase();setControlState();rebuildCar()});
+$('#customPaint').oninput=e=>{opts.paint=e.target.value;$('#paintName').textContent='CUSTOM';setControlState();rebuildCar()};$('#rimColor').oninput=e=>{opts.rimColor=e.target.value;rebuildCar()};$('#rimStyle').onchange=e=>{opts.rimStyle=e.target.value;rebuildCar()};$('#wheelSize').oninput=e=>{opts.wheelSize=Number(e.target.value);setControlState();rebuildCar()};$('#rideHeight').oninput=e=>{opts.rideHeight=Number(e.target.value);setControlState();rebuildCar()};$('#tint').oninput=e=>{opts.tint=Number(e.target.value);setControlState();rebuildCar()};$('#glowColor').oninput=e=>{opts.glowColor=e.target.value;rebuildCar()};$('#resetBuild').onclick=resetOpts;$('#saveBuild').onclick=saveBuild;$('#spinToggle').onclick=()=>{autoRotate=!autoRotate;$('#spinToggle').textContent='AUTO ROTATE: '+(autoRotate?'ON':'OFF')};
+$$('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeModal(m.id)}));document.addEventListener('keydown',e=>{if(e.key==='Escape')$$('.modal.open').forEach(m=>closeModal(m.id));if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();goPage('archive');$('#searchCars').focus()}});window.addEventListener('resize',resize3D);
+$('#skipBoot').onclick=()=>$('#boot').classList.add('hide');window.addEventListener('load',()=>setTimeout(()=>$('#boot').classList.add('hide'),2200));
+// First paint / local state.
+renderCars();renderGarage();updateCounts();
+</script>
+</body>
+</html>
